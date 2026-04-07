@@ -1,0 +1,193 @@
+/* Reset basic spacing */
+body{
+margin:0;
+font-family:Arial, sans-serif;
+position:relative;
+z-index:1;
+}
+
+/* Background overlay for better readability */
+body::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);
+z-index:-1;
+}
+
+/* Navigation Bar */
+.menu{
+background-color:#f5f5f5;
+padding:15px;
+text-align:center;
+box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Navigation Links */
+.menu a{
+color:#333;
+font-size:18px;
+text-decoration:none;
+margin:0 30px;
+font-weight:500;
+}
+
+/* Hover effect */
+.menu a:hover{
+color:#007bff;
+}
+
+/* Page content container */
+.container{
+text-align:center;
+margin-top:80px;
+}
+
+/* Headings */
+h1{
+color:white;
+font-size:40px;
+text-align:center;
+text-shadow:2px 2px 6px black;
+}
+
+h2{
+text-align:center;
+color:white;
+text-shadow:2px 2px 5px black;
+}
+
+/* Paragraph styling */
+p{
+color:white;
+font-size:18px;
+text-align:center;
+}
+
+
+/* Form container styling */
+.form-box{
+width:350px;
+margin:100px auto;
+padding:25px;
+
+background:rgba(255,255,255,0.25);
+backdrop-filter:blur(10px);
+
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+
+text-align:left;
+}
+
+/* Form inputs */
+.form-box input{
+width:100%;
+padding:10px;
+margin:8px 0;
+
+border:none;
+border-radius:5px;
+
+background:rgba(255,255,255,0.7);
+}
+
+/* Buttons */
+.form-box button{
+width:100%;
+padding:10px;
+
+background:#007bff;
+color:white;
+
+border:none;
+border-radius:5px;
+
+font-size:16px;
+cursor:pointer;
+}
+
+.form-box button:hover{
+background:#0056b3;
+}
+
+
+
+/* Register Page Background */
+.register-bg{
+background-image:url("../images/register.jpg");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+height:100vh;
+}
+
+/* Login Page Background */
+.login-bg{
+background-image:url("../images/login.jpg");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+height:100vh;
+}
+
+/* Courses Page Background */
+.courses-bg{
+background-image:url("../images/courses.jpg");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+height:100vh;
+}
+
+/* Admin Page Background */
+.admin-bg{
+background-image:url("../images/admin.jpg");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+height:100vh;
+}
+
+/* Home Page Background */
+.home-bg{
+background-image:url("../images/home.jpg");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+height:100vh;
+}
+
+/* ------------------ TABLE STYLING ------------------ */
+
+table{
+margin:40px auto;
+border-collapse:collapse;
+background:rgba(0,0,0,0.4);
+color:white;
+border-radius:8px;
+overflow:hidden;
+}
+
+th, td{
+padding:10px 20px;
+border:1px solid white;
+text-align:center;
+}
+
+th{
+background:rgba(0,0,0,0.6);
+}
+
+/* Table links only */
+table a{
+color:#00ffff;
+text-decoration:none;
+}
+
+table a:hover{
+color:yellow;
+}
